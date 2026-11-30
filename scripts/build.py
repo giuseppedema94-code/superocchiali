@@ -63,7 +63,7 @@ def page(path, title, desc, body, current=""):
 </main>
 <footer class="wrap foot">
 <p>superocchiali.it confronta i prezzi dei negozi online. Alcuni link sono di affiliazione: se compri, il negozio ci riconosce una piccola commissione. Il prezzo per te non cambia.</p>
-<nav aria-label="Pie di pagina"><a href="/privacy/">Privacy</a><a href="/sole/">Sole</a><a href="/vista/">Vista</a></nav>
+<nav aria-label="Piè di pagina"><a href="/privacy/">Privacy</a><a href="/sole/">Sole</a><a href="/vista/">Vista</a></nav>
 </footer>
 </body>
 </html>
@@ -101,7 +101,7 @@ faces_html = "".join(
 
 HOME = f"""<section class="dark" aria-labelledby="lenti">
 <div class="wrap">
-<div class="sec-head"><h1 id="lenti">Le Lenti del Giorno</h1><p>Prezzi presi ogni giorno dai negozi</p></div>
+<div class="sec-head"><h1 id="lenti">Le lenti del giorno</h1><p>Prezzi presi ogni giorno dai negozi</p></div>
 {offerte()}
 </div>
 </section>
@@ -115,7 +115,7 @@ HOME = f"""<section class="dark" aria-labelledby="lenti">
 
 <section class="wrap split" aria-labelledby="occhiometro">
 <div><h2 id="occhiometro">L'Occhiometro</h2>
-<p>Ogni offerta prende da 1 a 5 occhi. Contano solo dati veri: prezzo, spese di spedizione, giorni per il reso. Niente recensioni inventate.</p></div>
+<p>Ogni offerta prende da 1 a 5 occhi. Il voto tiene conto solo di prezzo, spese di spedizione e giorni per il reso, non delle recensioni.</p></div>
 <div class="meter" aria-label="Esempio di Occhiometro">
 <div class="meter-row"><span>Prezzo più basso</span><span class="eyes">{eyes(5)}</span></div>
 <div class="meter-row"><span>Spedizione gratis</span><span class="eyes">{eyes(4)}</span></div>
@@ -125,7 +125,7 @@ HOME = f"""<section class="dark" aria-labelledby="lenti">
 
 <section class="band" aria-labelledby="vicino">
 <div class="wrap">
-<h2 id="vicino">Visto da Vicino</h2>
+<h2 id="vicino">Visto da vicino</h2>
 <p>Le guide in arrivo.</p>
 <div class="grid">
 <div class="note"><p class="kind">Guida</p><h3>Aviator: sì, anche se non piloti</h3></div>
@@ -158,17 +158,17 @@ def reparto(nome, slug, lead, cats, faccia):
 
 SOLE = reparto(
     "Sole", "sole",
-    "Polarizzati, sportivi, vintage: confronta i prezzi dei negozi online e scegli quello che costa meno, spedizione compresa.",
+    "Confronta i prezzi dei negozi online e prendi quello che costa meno, spedizione compresa.",
     [("Polarizzati", "Tagliano i riflessi di acqua, neve e asfalto. Utili alla guida e al mare."),
      ("Sportivi", "Avvolgenti e leggeri, restano su anche quando corri."),
-     ("A specchio", "Lente riflettente: si vede poco dentro, si vede bene fuori."),
-     ("Vintage", "Tondi, aviator, wayfarer: le forme che tornano ogni estate."),
+     ("A specchio", "Lente riflettente. Da fuori non ti vedono gli occhi, da dentro vedi bene."),
+     ("Vintage", "Tondi, aviator e wayfarer, le forme che tornano ogni estate."),
      ("Bambini", "Lenti con filtro UV e montature che resistono alle cadute.")],
     "Viso tondo: forme squadrate. Viso quadrato: forme tonde. Viso ovale: quasi tutto, aviator compresi.")
 
 VISTA = reparto(
     "Vista", "vista",
-    "Montature economiche, in titanio, con filtro luce blu: confronta i prezzi e porta la ricetta del tuo ottico.",
+    "Confronta i prezzi delle montature online, poi porta la ricetta del tuo ottico.",
     [("Montature economiche", "Il necessario per vedere bene, senza pagare il marchio."),
      ("Luce blu", "Lenti con filtro per chi passa la giornata davanti a uno schermo."),
      ("Da lettura", "Graduazione fissa, da tenere in borsa o sul comodino."),
@@ -191,14 +191,14 @@ NOTFOUND = """<section class="wrap page-hero">
 </section>"""
 
 PAGES = [
-    ("/", "index.html", "superocchiali.it: occhiali da sole e da vista, prezzi a confronto",
-     "Confronta i prezzi di occhiali da sole e da vista nei negozi online. Scopri le montature giuste per la forma del tuo viso.", HOME, ""),
+    ("/", "index.html", "Prezzi occhiali da sole e da vista | superocchiali.it",
+     "Confronta i prezzi di occhiali da sole e da vista nei negozi online e trova le montature adatte alla forma del viso.", HOME, ""),
     ("/sole/", "sole/index.html", "Occhiali da sole: prezzi a confronto | superocchiali.it",
      "Occhiali da sole polarizzati, sportivi e vintage: confronta i prezzi dei negozi online.", SOLE, "/sole/"),
-    ("/vista/", "vista/index.html", "Occhiali da vista e montature: prezzi a confronto | superocchiali.it",
-     "Montature da vista economiche, in titanio e con filtro luce blu: confronta i prezzi dei negozi online.", VISTA, "/vista/"),
+    ("/vista/", "vista/index.html", "Occhiali da vista: prezzi a confronto | superocchiali.it",
+     "Montature da vista economiche, in titanio o con filtro luce blu: confronta i prezzi dei negozi online.", VISTA, "/vista/"),
     ("/privacy/", "privacy/index.html", "Privacy | superocchiali.it",
-     "Informativa privacy di superocchiali.it: niente cookie, niente dati personali.", PRIVACY, ""),
+     "Informativa privacy di superocchiali.it: il sito non usa cookie e non raccoglie dati personali.", PRIVACY, ""),
     ("/404.html", "404.html", "Pagina non trovata | superocchiali.it",
      "Pagina non trovata.", NOTFOUND, ""),
 ]
