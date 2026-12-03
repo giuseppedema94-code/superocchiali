@@ -1,0 +1,8 @@
+# superocchiali.it
+
+> Confronto prezzi di occhiali da sole e da vista nei negozi online italiani, con consigli sulla montatura adatta alla forma del viso. Gratuito, senza cookie e senza registrazione.
+
+## Pagine
+- [Home](https://superocchiali.it/): confronto prezzi e scelta della montatura per forma del viso.
+- [Occhiali da sole](https://superocchiali.it/sole/): polarizzati, sportivi e vintage.
+- [Occhiali da vista](https://superocchiali.it/vista/): montature economiche, in titanio o con filtro luce blu.
